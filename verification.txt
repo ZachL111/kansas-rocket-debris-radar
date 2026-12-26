@@ -1,0 +1,115 @@
+Section 2. Data
+  [PASS] 17 recordings with 1105 scans; no echo of any kind higher than 23.8 km
+  [PASS] minutes from scan to scan: Topeka 5.9, Tulsa 5.1, Kansas City 9.8
+  [PASS] Tulsa before the break-up: 499 of 515 echoes above 13 km stand still
+
+Section 3. High echoes at Topeka and Tulsa
+  [PASS] Topeka: 3 moving echoes above 13 km in 67 scans before the break-up, at most 1 in one; then 09:36 0,
+         09:42 1, 09:48 2, 09:54 9, 10:00 4, 10:05 7, 10:11 0
+  [PASS] Tulsa: 16 moving echoes above 13 km in 77 scans before the break-up, at most 4 in one; then 09:38 5,
+         09:43 32, 09:48 34, 09:53 16, 09:58 13, 10:03 5, 10:09 4
+  [PASS] Topeka: 23 of 23 echoes on a line moving east at 20 m/s, score 23; earlier that night at most 0
+  [PASS] Tulsa: 101 of 105 echoes on a line moving east at 20 m/s, score 100; earlier that night at most 1
+  [PASS] both radars: 124 of 128 echoes on the line, score 123; at most 19 in 41,652 control sets from 7
+         nights
+  [PASS] 164 separate stretches of time, 36 of them with a moving echo, each in nine directions: at most 12
+  [PASS] Topeka, best line of any speed and start: 18 m/s, 23 echoes, leaves the track -1.4 min after the
+         published break-up (-4.3 to 0.6)
+  [PASS] Tulsa, best line of any speed and start: 20 m/s, 103 echoes, leaves the track -1.1 min after the
+         published break-up (-2.2 to -0.2)
+  [PASS] computed falls: score 235, 179 with the six radars that have other nights; 60,000 control sets, a
+         third each: at most 38 earlier, 75 turned, 25 on other nights
+  [PASS] the 126 echoes on the two lines lie 45 to 482 km down the track
+  [PASS] the 6 other radars score at most 3; 14 of the 126 echoes lie within 100 km of Oklahoma City, which
+         recorded 0 on the line, 0 within 100 km of the others
+
+Section 4. Forecast and observation at Kansas City
+  [PASS] echoes above 2 km by scan, forecast, seen on the line and mean of the strips beside it: 09:56 5 2 1,
+         10:06 11 3 2, 10:16 23 10 2, 10:26 34 26 3, 10:35 32 69 3, 10:45 22 96 8, 10:55 12 98 5, 11:05 5 24
+         4, 11:15 3 1 3
+  [PASS] their median height in km, forecast and seen: 09:56 9.1 7.0, 10:06 7.8 8.8, 10:16 6.6 6.6, 10:26 4.8
+         5.5, 10:35 4.0 4.1, 10:45 3.1 3.2, 10:55 3.0 2.6, 11:05 3.1 2.2, 11:15 2.5 2.2; at most 0.9 apart in
+         scans with ten or more
+  [PASS] in all 147 forecast, 329 on the line, 31 beside it, difference 298
+  [PASS] score 52; 15,000 control sets, a third each: at most 17 earlier, 8 turned, 23 on 21 and 25 January;
+         6000 on two nights with rain: at most 35
+  [PASS] 16 separate stretches of 80 minutes: at most 17 in any direction; 5 of 23 January, which served to
+         set up the test: at most 20
+  [PASS] above 1.5 km 445 echoes on the line, 380 more than in the strips beside it
+  [PASS] the same count at most 21 in 141 other directions, 44 in 1224 control sets of 21 and 25 January, 112
+         in 612 of 17 January
+  [PASS] longer recordings of 7 nights: difference at most 172 (on 1997-01-24), number on a line at most 466
+  [PASS] best line of any speed and start: 19 m/s, 501 echoes, leaves the track at 09:27, 9 minutes early;
+         mean speed since the break-up 21 m/s
+  [PASS] a path from the track at the break-up that slows down evenly, 23 m/s then and 18 m/s after 90
+         minutes: scatter 3.0 km, straight line 3.0 km
+
+Section 5.1. Wind
+  [PASS] radial speeds known up to a multiple of 53 to 67 m/s
+  [PASS] Kansas City, 1.5 to 2 km: 63 echoes, median height 1.8 km, eastward wind 12 m/s, 47 speeds within 3
+         m/s of it; balloons 4 and 10
+  [PASS] Kansas City, 2 to 2.5 km: 59 echoes, median height 2.3 km, eastward wind 15 m/s, 49 speeds within 3
+         m/s of it; balloons 6 and 13
+  [PASS] Kansas City, 2.5 to 3 km: 56 echoes, median height 2.7 km, eastward wind 16 m/s, 54 speeds within 3
+         m/s of it; balloons 9 and 15
+  [PASS] Kansas City, 3 to 4 km: 78 echoes, median height 3.4 km, eastward wind 17 m/s, 74 speeds within 3 m/s
+         of it; balloons 14 and 17
+  [PASS] Kansas City, 4 to 5 km: 44 echoes, median height 4.5 km, eastward wind 19 m/s, 44 speeds within 3 m/s
+         of it; balloons 18 and 23
+  [PASS] Kansas City, 5 to 6 km: 24 echoes, median height 5.5 km, eastward wind 21 m/s, 23 speeds within 3 m/s
+         of it; balloons 18 and 27
+  [PASS] Kansas City, 6 to 7 km: 17 echoes, median height 6.4 km, eastward wind 22 m/s, 16 speeds within 3 m/s
+         of it; balloons 20 and 27
+  [PASS] Kansas City, 7 to 10 km: 9 echoes, median height 7.8 km, eastward wind 21 m/s, 6 speeds within 3 m/s
+         of it; balloons 19 and 24
+  [PASS] Kansas City: 238 of 350 speeds within 6 m/s of the wind above Topeka, 76 expected for random speeds
+  [PASS] Topeka, 13 to 17 km: 12 echoes, median height 14.2 km, eastward wind 20 m/s, 9 speeds within 3 m/s of
+         it; balloons 21 and 30
+  [PASS] Topeka, 17 to 24 km: 11 echoes, median height 18.1 km, eastward wind 17 m/s, 7 speeds within 3 m/s of
+         it; balloons 12 and 16
+  [PASS] Topeka: 20 of 23 speeds within 6 m/s of the wind above Topeka, 4 expected for random speeds
+  [PASS] Tulsa, 9 to 10 km: 52 echoes, median height 9.6 km, eastward wind 58 m/s, 39 speeds within 3 m/s of
+         it; balloons 55 and 31
+  [PASS] Tulsa, 10 to 11 km: 49 echoes, median height 10.4 km, eastward wind 61 m/s, 37 speeds within 3 m/s of
+         it; balloons 61 and 34
+  [PASS] Tulsa, 11 to 12 km: 41 echoes, median height 11.4 km, eastward wind 43 m/s, 15 speeds within 3 m/s of
+         it; balloons 16 and 30
+  [PASS] Tulsa, 12 to 13 km: 31 echoes, median height 12.5 km, eastward wind 39 m/s, 19 speeds within 3 m/s of
+         it; balloons 43 and 33
+  [PASS] Tulsa, 13 to 14 km: 18 echoes, median height 13.6 km, eastward wind 32 m/s, 13 speeds within 3 m/s of
+         it; balloons 62 and 34
+  [PASS] Tulsa, 14 to 16 km: 31 echoes, median height 15.3 km, eastward wind 29 m/s, 18 speeds within 3 m/s of
+         it; balloons 43 and 22
+  [PASS] Tulsa, 16 to 18 km: 23 echoes, median height 16.9 km, eastward wind 20 m/s, 17 speeds within 3 m/s of
+         it; balloons 12 and 21
+  [PASS] Tulsa, 18 to 24 km: 27 echoes, median height 19.7 km, eastward wind 11 m/s, 13 speeds within 3 m/s of
+         it; balloons 19 and 13
+  [PASS] layers in which a wind above 80 m/s would fit better: Topeka from 17 km, 11 speeds, 87 m/s
+
+Section 5.2. Sinking
+  [PASS] Tulsa, minutes after the break-up and median height in km: 6 20.3, 11 18.0, 17 15.5, 22 15.0, 27
+         13.9, 32 13.5
+  [PASS] Kansas City at 75 to 95 km, minutes after the break-up and median height in km: 48 6.5, 57 5.3, 65
+         4.6, 72 3.1, 90 1.5; 1.6 m/s down (1.4 to 1.9)
+  [PASS] Kansas City, the 8 last echoes, after 100 to 105 minutes: median height 1.7 km
+
+Section 5.3. Moment of release
+  [PASS] Topeka: median release -4 s after the published break-up (-9 to 2 s), mass per drag area 0.5 kg/m2
+         (0.4 to 1.1)
+  [PASS] Tulsa: median release 29 s after the published break-up (4 to 44 s), mass per drag area 1.6 kg/m2
+         (0.6 to 4.0)
+  [PASS] with all echoes five minutes earlier or later the median moves by at most 5 s at Topeka and 17 s at
+         Tulsa, and nine tenths of all moments span 86 and 49 s instead of 49 s
+  [PASS] 33 of 126 echoes fit a release within 10 s of the published break-up, 120 one between 10 s before and
+         50 s after it, 2 fit none
+  [PASS] drag coefficient at low speed half that at high speed: median release 1 s at Topeka, 37 s at Tulsa
+  [PASS] drag coefficient at low speed twice that at high speed: median release -12 s at Topeka, 16 s at Tulsa
+  [PASS] 60 s after the break-up a heavy body is 442 km down the track and 73 km high
+
+Section 6. Other explanations
+  [PASS] groups of more than six cells above 13 km that night: 0 at Topeka, 0 at Tulsa
+  [PASS] 113 echoes above 13.7 km, highest 23.5 km; the lowest beam points 6.2 degrees up
+  [PASS] median echo as strong as one object of 7 cm2 (range 2 to 29)
+  [PASS] heavy pieces: 42 crossings of a beam, 1.3 echoes expected, none in one of 4 such cases
+
+60 of 60 checks passed

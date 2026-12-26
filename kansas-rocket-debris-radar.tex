@@ -1,0 +1,472 @@
+% Compile twice with pdfLaTeX or once with Tectonic. All references are embedded below.
+\documentclass[11pt,letterpaper,twoside]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,textwidth=6.26in,textheight=8.75in,centering,
+            headheight=14pt,headsep=18pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{23,55,87}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+    pdfauthor={Zachary J. Lewis},
+    pdftitle={Weather radar echoes from Delta II debris over Kansas and Oklahoma on 22 January 1997},
+    pdfsubject={Re-entry of space debris and weather radar},
+    pdfkeywords={re-entry, space debris, Delta II, weather radar, NEXRAD, WSR-88D}]{hyperref}
+\urlstyle{same}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{2.0em}
+\clubpenalty=10000
+\widowpenalty=9000
+\displaywidowpenalty=6000
+\raggedbottom
+\setlength{\belowcaptionskip}{5pt}
+\setlength{\tabcolsep}{5pt}
+
+\theoremstyle{definition}
+\newtheorem{result}{Result}[section]
+\newcommand{\degr}{^\circ}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\makeatletter
+\def\ps@paper{%
+ \def\@oddhead{\normalfont\small\color{ink}\hfil
+    \textsc{Radar echoes from Delta II debris, 22 January 1997}\hfil\llap{\thepage}}%
+ \def\@evenhead{\normalfont\small\color{ink}\rlap{\thepage}\hfil
+    \textsc{Zachary J. Lewis}\hfil}%
+ \let\@oddfoot\@empty\let\@evenfoot\@empty}
+\makeatother
+\pagestyle{paper}
+
+\begin{document}
+
+\thispagestyle{plain}
+\begin{center}
+  {\color{ink}\LARGE\bfseries Weather Radar Echoes from Delta II Debris\\[3pt]
+      over Kansas and Oklahoma on 22 January 1997\par}
+  \vspace{1em}
+  {\large Zachary J. Lewis\par}
+  \vspace{.3em}
+  {\small Independent researcher\quad
+     \href{mailto:zachthinksmedia@gmail.com}{\texttt{zachthinksmedia@gmail.com}}\par}
+  \vspace{.65em}
+  {\small December 2026\par}
+\end{center}
+
+\begin{abstract}
+The second stage of a Delta~II rocket broke up over Kansas on 22 January 1997, at
+09:36:07~UT in the published reconstruction. We examined recordings of nine weather radars.
+Those at Topeka and Tulsa show faint echoes within minutes of the break-up, at heights of 13
+to 24~km. Of these 128 echoes, 124 lie on a line, devised after they had been seen, that
+leaves the stage's ground track at the break-up and moves east at 20~m/s. That is 123 more
+than beside the line, against at most 19 in 41,652 overlapping control sets from seven
+nights. From the echoes at Topeka we forecast 147 at Kansas City, before opening its files
+of that night. The radar there recorded 298 more on the line than beside it, at heights
+mostly within 1~km of the forecast. The echoes move with the wind measured by balloons and
+sink below 2~km within 105 minutes. We conclude that the radars very probably recorded light
+debris of the stage, probably released over about a minute. The recovered heavy pieces left
+no recognisable echo, and the material of the light debris is unknown.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+The weather radars of the United States scan the sky every five to ten minutes, and their
+recordings are kept in a public archive \cite{nexrad}. They also record objects that are not
+weather, among them falling meteorites and debris of spacecraft \cite{fries2010,fries2016}.
+
+On 22 January 1997 the second stage of a Delta~II rocket, launched in April 1996, came down
+over the central United States. In the reconstruction by Ailor et al.\ \cite{ailor2005} it
+broke up at 09:36:07~UT over northern Kansas, at a height of 78.9~km, while it flew almost
+due south at 7.7~km/s. The empty stage had a mass of 920~kg. A tank of 250~kg, a titanium
+sphere of 30~kg and a thrust chamber were found in Texas \cite{ailor2005,nasa1997}. A light
+piece of glass-fibre cloth fell near Tulsa, and the wind had carried it more than 33~km from
+the ground track \cite{ailor2005}.
+
+\begin{result}\label{res:main}
+The radars at Topeka, Tulsa and Kansas City very probably recorded light debris of this
+stage. Within 35 minutes 124 faint echoes appear at 13 to 24~km on a line that leaves the
+stage's ground track at the break-up, and hundreds more later and lower at Kansas City. They
+move with the wind and sink below 2~km in an hour and three quarters. Those at Kansas City
+were forecast before its files of that night were opened.
+\end{result}
+
+\paragraph{Earlier work.} The closest parallel is in Fries and Fries \cite{fries2010}, who
+found meteorite falls in the same archive and also the debris of a Soyuz upper stage over
+Colorado on 4 January 2007, a line of echoes more than 200~km long that drifted east for
+about 22~minutes. The oldest published case of re-entering debris on weather radar that we
+found is that of Columbia in February 2003 \cite{nws2003}. Evans \cite{evans2000} followed
+the cloud of another Delta~II, which exploded at launch five days before the event studied
+here. NASA reported in 2016 that seven re-entries had been examined on weather radar and
+named one of them \cite{fries2016}. Jah and Selvam \cite{jah2025} propose criteria for
+recognising re-entering objects in such data. The study of Ailor et al.\ rests on tracking
+data, unspecified other sensor data and the places where pieces were found. We found no
+published report that a weather radar recorded this re-entry.
+
+\section{Data}\label{sec:data}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/echoes.pdf}
+\caption{Echoes on the moving line, above 13~km at Topeka and Tulsa and above 1.5~km at
+Kansas City. (a) Break-up point (star), ground track and radars (triangles). (b) Distance
+from the ground track. Pale dots are the other echoes at Kansas City. (c) Height above sea
+level, with the descent computed in Section~\ref{sec:release} for 0.3, 1 and 3~kg per m$^2$
+of drag area.}
+\label{fig:echoes}
+\end{figure}
+
+We used recordings of nine radars of the type WSR-88D \cite{nexrad}. In one scan the antenna
+turns at 5 to 14 rising angles of elevation, which takes five to six minutes at Topeka and
+Tulsa and ten at Kansas City. The turns give the strength of the echoes in cells of 1~km by
+$1\degr$ and their speed along the line of sight in cells of 250~m, at the two lowest angles
+in separate turns. The speed is known only up to a multiple of 53 to 67~m/s. The recordings
+end at a height of about 24~km.
+
+An echo here is a group of at most six cells of one turn that touch at sides or corners, on
+a grid of $1\degr$ by 1~km. We leave out larger groups, which are rain, cloud or ground, and
+echoes slower than 2~m/s, because the ground near a radar also echoes through the edges of
+its beam. The second rule removes 499 of the 515 echoes above 13~km at Tulsa before the
+break-up. Echoes without a measured speed are kept.
+
+For heights above 13~km, 30 to 150~km from the radar, we used 17 recordings with 1105 scans,
+eight of the night of 22 January from Kansas to southern Texas and nine of other nights from
+19 to 28 January. For Kansas City we used heights above 1.5~km, at 20 to 160~km, on seven
+nights from 17 to 26 January. The ground track is that of a heavy body in still air from the
+state at the break-up in Table~5 of \cite{ailor2005}. The winds are from the balloons of
+12~UT at Topeka, Springfield (Missouri) and Norman (Oklahoma) \cite{iem}.
+
+\section{High echoes at Topeka and Tulsa}\label{sec:high}
+
+
+
+From 03:00~UT to the break-up Topeka made 67 scans. Only three moving echoes appear in them
+above 13~km, never two in one scan. The five scans from 09:42 to 10:05~UT contain 1, 2, 9, 4
+and 7. Tulsa has 16 moving echoes in 77 scans of the same hours, at most four in one, and
+then 5, 32, 34, 16, 13 and 5 in the six scans from 09:38 to 10:03~UT
+(Figure~\ref{fig:echoes}).
+
+These echoes form a line that moves east. As its score we take the number of echoes within
+5~km of a line that leaves the ground track at the time of the break-up and moves east,
+parallel to it, at a constant speed, less one third of the number in the strips from 5 to
+20~km on both sides, which are three times as wide. We count echoes from 2 to 36~minutes
+after the break-up. Of the speeds from 5 to 35~m/s, 20~m/s gives the highest score at both
+radars. All 23 echoes at Topeka and 101 of 105 at Tulsa lie within 5~km of this line, and
+the two scores add up to 123.
+
+\begin{table}[t]
+\centering
+\caption{Scores of the echoes and of the control sets. Sets marked ``turned'' contain the
+echoes of the same hours, turned about the radar. All but the separate stretches overlap in
+time. The sets for the high echoes come from seven nights, those for Kansas City from five.}
+\label{tab:controls}
+\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Test and score of the event & Control sets & Number & Highest\\
+\midrule
+Moving line, Topeka and Tulsa: 123 & 17 recordings, all times and directions & 41,652 & 19\\
+ & separate stretches, each in nine directions & 164 & 12\\
+\addlinespace
+Computed falls, seven radars: 235 & earlier that night & 20,000 & 38\\
+ & turned & 20,000 & 75\\
+ & other nights (six radars, event score 179) & 20,000 & 25\\
+\addlinespace
+Forecast for Kansas City: 52 & earlier that night & 5000 & 17\\
+ & turned & 5000 & 8\\
+ & 21 and 25 January & 5000 & 23\\
+ & 17 and 24 January, nights with rain & 6000 & 35\\
+ & separate stretches of 80 min, any direction & 16 & 17\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The line was devised after the echoes had been seen. We therefore treated control sets in
+the same way, with the same freedom of speed (Table~\ref{tab:controls}). On the line itself
+the highest score earlier that night is 0 at Topeka and 1 at Tulsa. For both radars together
+we took each of the 17 recordings as that of Topeka and of Tulsa, with a start every five
+minutes and in 36 directions. These 41,652 sets, most of which overlap in time, reach at
+most 19. In 164 separate stretches of time, each in nine directions, the highest score is
+12, and only 36 hold any moving echo. All these sets come from only seven nights, 22~January
+before the break-up and six others, so their number is not a number of independent trials.
+
+The best line of any speed and start, fitted to the echoes within 8~km of it, moves at
+18~m/s at Topeka and at 20~m/s at Tulsa and holds 23 and 103 echoes. It leaves the ground
+track 1.4 minutes before the published time at Topeka (4.3 before to 0.6 after) and 1.1
+minutes before it at Tulsa (2.2 to 0.2 before). Here and below such ranges hold nine tenths
+of the values. A stronger wind above 24~km could explain this. The 126 echoes lie 45 to
+482~km down the track from the break-up point, with a gap where the track is far from both
+radars. The other six radars score at most 3. Only Oklahoma City is within 100~km of any of
+these echoes, namely of 14. It recorded none on the line, although we would have expected a
+few.
+
+A second test uses no straight line. We computed the falls of many kinds of pieces from the
+published break-up point through the winds of that day and scored how well each echo agrees
+with such a fall in place, time, height and speed. Only agreements with a chance below 1 in
+400 count. The rule and its limits were fixed before the files of that night were opened.
+With seven radars, all but Kansas City and Del Rio, the score is 235, and 60,000 control
+sets reach at most 75. All these falls start at the published moment, so they fit fewer than
+half of the high echoes (Section~\ref{sec:release}).
+
+\section{Forecast and observation at Kansas City}\label{sec:kc}
+
+The radar at Kansas City stands east of the northern part of the track and sees the debris
+later and lower. Before we opened its files of that night, we computed from the echoes at
+Topeka, the winds and the sinking speeds how many echoes each scan should contain, and at
+which height. The sensitivity of the radar was taken from its files of 23 January.
+
+\begin{table}[t]
+\centering
+\caption{Echoes above 2~km at Kansas City, forecast and recorded, within 8~km of the line that
+moves at 20~m/s and as the mean of strips of the same width beside it. Heights are medians.}
+\label{tab:kc}
+\small
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Scan (UT) & 09:56 & 10:06 & 10:16 & 10:26 & 10:35 & 10:45 & 10:55 & 11:05 & 11:15 & Total\\
+\midrule
+Echoes, forecast    &   5 &  11 &  23 &  34 &  32 &  22 &  12 &   5 &   3 & 147\\
+Echoes on the line  &   2 &   3 &  10 &  26 &  69 &  96 &  98 &  24 &   1 & 329\\
+Echoes beside it    &   1 &   2 &   2 &   3 &   3 &   8 &   5 &   4 &   3 &  31\\
+Height, forecast (km) & 9.1 & 7.8 & 6.6 & 4.8 & 4.0 & 3.1 & 3.0 & 3.1 & 2.5 &\\
+Height on the line (km) & 7.0 & 8.8 & 6.6 & 5.5 & 4.1 & 3.2 & 2.6 & 2.2 & 2.2 &\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In Table~\ref{tab:kc} the echoes are counted on the line found at Topeka and Tulsa. Above
+2~km, 329 echoes lie on it, 298 more than in the strips beside it. The forecast was 147, and
+other assumptions about the pieces had given up to 295. In the six scans with ten or more
+echoes the median height differs from the forecast by at most 0.9~km. The number peaks 20 to
+30 minutes later than forecast, which suggests that the pieces were lighter and smaller than
+assumed.
+
+The test fixed beforehand scores the agreement with computed falls, as in
+Section~\ref{sec:high}, but with pieces released from 40~s before to 60~s after the break-up
+and moved 3.5~km east, as the echoes at Topeka and Tulsa required. It gives 52, and 15,000
+control sets reach at most 23. Two nights with rain, added later, reach 35, and five
+separate stretches of 23 January, the night used to set up the test, 20. The limit of 1 in
+400 matters here: if all agreements counted, 16 to 26 of 5000 sets from earlier that night,
+depending on the draw, would score as high as the event. We had expected about 120, between
+85 and 156. Each scan is compared with the three scans before it, and the many echoes of the
+line raised that level themselves. A plain count above 1.5~km from 36~minutes after the
+break-up on gives 445 echoes on the line, 380 more than beside it. This difference reaches
+at most 21 with the echoes turned by $40\degr$ to $320\degr$ about the radar and, in the
+same hours, 44 on 21 and 25 January and 112 on the rainy night of 17 January. In recordings
+of 7.5 to 10 hours from seven nights, that of the event up to the break-up, it reaches 172
+and the number on a line 466, both in rain.
+
+These echoes alone do not fix the time of the break-up. The best line of any speed and start
+moves at 19~m/s and leaves the ground track at 09:27~UT, nine minutes early. A path that
+leaves the track at the published time and slows down evenly, from 23 to 18~m/s within an
+hour and a half, fits as well (scatter 3.0~km in both cases). The wind is indeed weaker near
+the ground, but falls computed with the balloon winds do not give an early start.
+
+\section{Motion of the echoes}\label{sec:motion}
+
+\subsection{Wind}\label{sec:wind}
+
+A radar measures only the speed along its line of sight, but echoes at one height in
+different directions together give the wind that carries them. For 18 layers we searched for
+the horizontal wind that agrees best with the measured speeds, with allowance for their
+ambiguity (Figure~\ref{fig:wind}). The search covered $-10$ to 80~m/s toward the east. In
+the highest layer at Topeka, with 11 speeds, 87~m/s would fit slightly better than 17~m/s,
+but the echoes drift far too slowly for that. Over Kansas the eastward wind rises from
+12~m/s at 1.8~km to 22~m/s at 6.4~km. Over Oklahoma it falls from 61~m/s at 10.4~km to
+11~m/s at 19.7~km. In 17 layers it lies between the values of the two balloons or within
+4~m/s of one of them. The exception is the layer from 11 to 12~km over Oklahoma, where the
+balloon of Norman shows a narrow minimum and only 15 of 41 speeds agree with a single wind.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/wind.pdf}
+\caption{Eastward wind by height, read from the echoes (symbols with their ranges) and measured
+by balloons at 12~UT (lines). (a) Radars at Kansas City (grey circles) and Topeka (orange diamonds). (b)
+Tulsa.}
+\label{fig:wind}
+\end{figure}
+
+Without any fit, 238 of the 350 speeds measured at Kansas City lie within 6~m/s of the wind
+above Topeka at the height of the echo, and 20 of 23 at Topeka. For random speeds 76 and 4
+would be expected.
+
+\subsection{Sinking}\label{sec:sinking}
+
+At Tulsa the median height of the echoes falls from 20.3~km six minutes after the break-up
+to 15.5~km after 17~minutes. At Kansas City the beams come closer to the ground as the
+echoes approach the radar, which alone would lower their heights. At fixed distances of 75
+to 95~km the median height falls from 6.5~km after 48~minutes to 1.5~km after 90~minutes. A
+straight line of height against time through all echoes there falls by 1.6~m/s (1.4 to
+1.9~m/s). Single pieces sink faster, because the beams show only heights from 1.5 to about
+8~km there and miss first the higher pieces and later the lower ones. The last eight echoes
+on the line, after 100 to 105~minutes, have a median height of 1.7~km.
+
+\subsection{Moment of release}\label{sec:release}
+
+The air stops a light piece within a few minutes of its release, and the piece then sinks at
+its terminal speed. How far it flies and how fast it sinks both depend on its mass per drag
+area, the mass divided by the product of cross-section and drag coefficient. The place of an
+echo along the track and the time at which it has come down to its height therefore give
+this quantity and the moment of release. We computed the flight of light pieces that leave a
+heavy body, of 100~kg per m$^2$ of drag area, on the path of the stage, in the vertical
+plane of the track and in the U.S.\ Standard Atmosphere \cite{ussa1976}.
+
+At Topeka the median release is 4~s before the published break-up (9~s before to 2~s after).
+At Tulsa, farther down the track, it is 29~s after it (4 to 44~s). The mass per drag area is
+0.5~kg/m$^2$ at Topeka (0.4 to 1.1) and 1.6~kg/m$^2$ at Tulsa (0.6 to 4.0). Of the 126
+echoes only 33 fit a release within 10~s of the published time, but 120 fit one between 10~s
+before and 50~s after it, and two fit none. If the drag coefficient at low speed is half or
+twice that at high speed, the medians become 1 and 37~s or $-12$ and 16~s. These moments
+follow mainly from the places along the track. If the echoes had come five minutes earlier
+or later, the medians would move by at most 5~s at Topeka and 17~s at Tulsa, so they do not
+confirm the time of the break-up independently. In both cases nine tenths of the moments
+would still span at least 49~s, so the stage probably shed light pieces for about a minute,
+in which a heavy body flies 442~km. It may have done so for longer, because later pieces
+came down beyond the reach of Tulsa. This was found after the echoes were known.
+
+\section{Other explanations}\label{sec:other}
+
+Of the 126 echoes at Topeka and Tulsa, 113 lie above 13.7~km, higher than airliners fly, and
+no aircraft follows the wind at every height. Rain and cloud give extended echoes, but
+neither radar recorded a group of more than six cells above 13~km between 03:00 and
+10:50~UT. The ground stands still, and the beams concerned point at least $6.2\degr$ upward.
+Interference from other transmitters would not show the speed of the wind, and birds and
+insects do not reach these heights.
+
+The nearest alternative is chaff, thin fibres that aircraft release to confuse radars. It
+drifts with the wind and sinks at 0.33 to 1.67~m/s \cite{murphy2016}. How much faster than
+1.6~m/s the echoes sink cannot be read from them directly, so we do not use their motion as
+an argument. The fibres would have to be laid along more than 400~km of the ground track, up
+to 24~km high and within minutes of the break-up. This is very improbable, but the radar
+data alone cannot exclude it.
+
+The median high echo is as strong as that of one object with a radar cross-section of
+7~cm$^2$ in the middle of the beam (2 to 29~cm$^2$). This is what the radars can record at
+such distances and not a typical size of the pieces, because weaker echoes are lost and the
+processor suppresses strong echoes from single points \cite[p.~4-5]{fmh11b}. The three heavy
+pieces reflect much more. They crossed the beams of four radars in Texas. We had listed 42
+such crossings beforehand, with 1.3 expected echoes in all, and recognised none, which would
+happen in one of four such cases. Their absence therefore says little for or against the
+result.
+
+\section{Limitations}\label{sec:limits}
+
+The identification rests on place, time, height and motion. No echo can be tied to a piece
+that was found, and the heavy pieces, which could provide this link, were not seen. Oklahoma
+City did not record the few southern echoes that we would have expected there. The published
+time of the break-up is a fit to the places where heavy pieces fell. The ground track is
+therefore not independent of these finds, but it is independent of the echoes.
+
+The material of the light debris is unknown. Its mass per drag area suits sheet, foil or
+cloth, and the piece near Tulsa was cloth, but we have not examined which materials survive
+a release at 7.7~km/s. The moments of release rest on a simple model without wind along the
+track.
+
+Our search may have missed a report of that time, and this re-entry may be one of the six
+that NASA's summary of 2016 counts without naming them \cite{fries2016}. Light debris picked
+up in 1997 where the line came down, near Kansas City, and matched to the stage would
+confirm the identification. A similar high line of echoes on a night without a re-entry, or
+the record of a chaff release in these minutes, would count against our conclusion.
+
+\section{Data and verification}\label{sec:verification}
+
+The program \code{verify.py} recomputes the numbers in this paper from the files in
+\code{data/} and compares them with the printed values. The files hold echoes cut out of the
+recordings. The decoding of the recordings and the two tests with computed falls are not
+repeated. The scores of these tests, the forecast for Kansas City, the highest counts there
+in the longer recordings and the expected echoes of the heavy pieces are included as tables.
+The expected output is in \code{verification.txt}, and all files are at
+\href{https://github.com/ZachL111/kansas-rocket-debris-radar}{\mbox{github.com/ZachL111/kansas-rocket-debris-radar}}.
+
+\paragraph{Data and acknowledgements.} NEXRAD Level~II data come from the NOAA National
+Centers for Environmental Information \cite{nexrad} and were accessed on 24 December 2026
+from \href{https://registry.opendata.aws/noaa-nexrad}{registry.opendata.aws/noaa-nexrad}.
+The files in \code{data/} are cut-outs with rounded values and are not original NOAA data.
+Balloon soundings come from the Iowa Environmental Mesonet of Iowa State University
+\cite{iem}. Sources, terms and details are in \code{data/README.md}.
+
+\section*{AI assistance and verification}
+
+This is an unrefereed preprint and has not undergone human peer review. Zachary J.\ Lewis is
+the sole author. The author credits Claude Opus 5.6 and Claude Fable 5.2 (Anthropic) as AI
+research assistants. AI tools helped find the echoes, write the analysis code and prepare
+the manuscript. The checks in \code{verify.py} cover the arithmetic and the stated
+comparisons, not the correctness of the source data.
+
+{\small
+\begin{thebibliography}{99}
+
+\bibitem{ailor2005}
+W.~Ailor, W.~Hallman, G.~Steckel, and M.~Weaver,
+\emph{Analysis of Reentered Debris and Implications for Survivability Modeling},
+in \emph{Proceedings of the Fourth European Conference on Space Debris}, ESA SP-587 (2005).
+\href{https://conference.sdo.esoc.esa.int/proceedings/sdc4/paper/44/SDC4-paper44.pdf}{conference.sdo.esoc.esa.int/proceedings/sdc4/paper/44}.
+
+\bibitem{evans2000}
+R.~J. Evans,
+\emph{Delta II Explosion Plume Analysis Report},
+NASA/CR-2000-208582, Kennedy Space Center (2000).
+\href{https://ntrs.nasa.gov/citations/20000094557}{ntrs.nasa.gov/citations/20000094557}.
+
+\bibitem{fries2010}
+M.~Fries and J.~Fries,
+\emph{Doppler weather radar as a meteorite recovery tool},
+Meteorit.\ Planet.\ Sci.\ \textbf{45} (2010), 1476--1487.
+\href{https://doi.org/10.1111/j.1945-5100.2010.01115.x}{doi:10.1111/j.1945-5100.2010.01115.x}.
+
+\bibitem{fries2016}
+M.~D. Fries,
+\emph{Utilizing Weather RADAR for Rapid Location of Meteorite Falls and Space Debris Re-Entry},
+NASA Johnson Space Center, JSC-CN-37767 (2016).
+\href{https://ntrs.nasa.gov/citations/20160012720}{ntrs.nasa.gov/citations/20160012720}.
+
+\bibitem{iem}
+Iowa Environmental Mesonet, Iowa State University,
+\emph{Rawinsonde (RAOB) Data Archive},
+\href{https://mesonet.agron.iastate.edu/archive/raob/}{mesonet.\allowbreak agron.\allowbreak iastate.edu/\allowbreak archive/\allowbreak raob}, read 24 December 2026.
+
+\bibitem{jah2025}
+M.~Jah and A.~Selvam,
+\emph{Differentiating Weather Phenomena from Reentering Objects Using NEXRAD Radar},
+AMOS 2025 Technical Papers.
+\href{https://doi.org/10.64861/ktcy6769}{doi:10.64861/ktcy6769}.
+
+\bibitem{murphy2016}
+T.~A. Murphy, R.~A. Wade, and B.~C. Carcione,
+\emph{Observations and Operational Considerations of the 4 June 2013 Chaff Event in Northern Alabama},
+J.\ Operational Meteor.\ \textbf{4} (2016), 34--45.
+\href{https://doi.org/10.15191/nwajom.2016.0403}{doi:10.15191/nwajom.2016.0403}.
+
+\bibitem{nasa1997}
+NASA Johnson Space Center,
+\emph{Rocket Body Components Survive Reentry},
+The Orbital Debris Quarterly News \textbf{2}, no.~2 (1997), 4.
+\href{https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv2i2.pdf}{orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/odqnv2i2.pdf}.
+
+\bibitem{nws2003}
+National Weather Service, Spaceflight Meteorology Group,
+\emph{STS-107 Post Flight Weather Summary} (2003).
+\href{https://webarchive.library.unt.edu/eot2008/20081019194456/http://www.srh.noaa.gov/smg/sts107post.htm}{University of North Texas web archive, copy of 19 October 2008}.
+
+\bibitem{nexrad}
+NOAA National Weather Service (NWS) Radar Operations Center,
+\emph{NOAA Next Generation Radar (NEXRAD) Level 2 Base Data},
+files of nine radars, January 1997, NOAA National Centers for Environmental Information (1991).
+\href{https://doi.org/10.7289/V5W9574V}{doi:10.7289/V5W9574V}, read 24 December 2026.
+
+\bibitem{fmh11b}
+Office of the Federal Coordinator for Meteorological Services and Supporting Research,
+\emph{Federal Meteorological Handbook No.~11, Doppler Radar Meteorological Observations, Part B: Doppler Radar Theory and Meteorology}, FCM-H11B-2005 (2005).
+\href{https://web.archive.org/web/20060708085413/http://www.ofcm.gov:80/fmh11/fmh11partb/2005pdf/fmh-11B-2005.pdf}{Internet Archive copy of 8 July 2006}.
+
+\bibitem{ussa1976}
+\emph{U.S. Standard Atmosphere, 1976}, NASA-TM-X-74335, NOAA-S/T-76-1562 (1976). \href{https://ntrs.nasa.gov/citations/19770009539}{ntrs.nasa.gov/\allowbreak citations/\allowbreak 19770009539}.
+
+\end{thebibliography}
+}
+
+\end{document}
